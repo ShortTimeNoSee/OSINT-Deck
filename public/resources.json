@@ -3077,6 +3077,20 @@
       }]
     },
     {
+      "name": "H1DR4 Police Incident Map",
+      "type": "url",
+      "url": "https://h1dr4.dev/map",
+      "description": "Browse monthly Police.uk street-level records in England and Wales. Pins are approximate and can represent multiple records.",
+      "tags": [
+        "maps",
+        "public records",
+        "Police.uk"
+      ],
+      "cost": "free",
+      "platform": "web",
+      "last_checked": "2026-11-24T09:16:28Z"
+    },
+    {
       "name": "Google Maps",
       "type": "url",
       "url": "https://www.google.com/maps/"
