@@ -219,6 +219,11 @@
         "url": "https://www.hudsonrock.com/threat-intelligence-cybercrime-tools"
       },
       {
+        "name": "Dark Radar",
+        "type": "url",
+        "url": "https://investigation.darkradar.com/investigate"
+      },
+      {
         "name": "DeHashed (R)",
         "type": "url",
         "url": "https://dehashed.com/"
